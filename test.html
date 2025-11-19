@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="docc.js" defer></script>
+</head>
+<body>
+  <h1>Profile Page</h1>
+
+  <form id="profileForm">
+
+    <div>
+      <label>Name:</label><br>
+      <input type="text" id="nameInput" placeholder="Enter your name"
+      pattern="[A-Za-z ]+" title="Only letters allowed">
+    </div><br>
+
+    <div>
+      <label>Age:</label><br>
+      <input type="text" id="age" placeholder="Enter your age">
+    </div><br>
+
+    <div>
+      <label>Gender:</label><br>
+      <select id="choice">
+        <option value="" disabled selected>Select gender</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+        <option value="Other">Other</option>
+      </select>
+    </div><br>
+
+    <div>
+      <label>Email:</label><br>
+      <input type="email" id="email" placeholder="Enter your email">
+    </div><br>
+
+    <div>
+      <label>Phone:</label><br>
+      <input type="tel" id="phone" placeholder="Enter your phone number">
+    </div><br>
+
+    <div>
+      <label>About You:</label><br>
+      <textarea id="bio" rows="4" cols="40" placeholder="Write something about yourself"></textarea>
+    </div><br>
+
+    <div>
+      <label>Profile Picture:</label><br>
+      <input type="file" id="photo" accept="image/*">
+    </div><br>
+
+    <div>
+      <label>City:</label><br>
+      <input type="text" id="city">
+    </div><br>
+
+    <div>
+      <label>Country:</label><br>
+      <input type="text" id="country">
+    </div><br>
+
+    <button type="button" onclick="showProfile()">Submit</button>
+
+  </form>
+
+  <br>
+  <div id="result"></div>
+
+</body>
+</html>

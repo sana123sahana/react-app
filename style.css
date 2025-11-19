@@ -1,0 +1,21 @@
+body {
+  font-family:cursive;
+  margin: 40px;
+  background: #fafafa;
+}
+
+h1{
+    font-family: cursive;
+    color: #4396f5;
+    text-align: center;
+}
+
+button {
+  background-color: #97c4f9;   /* Button color */
+  color: white;                /* Text color */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
